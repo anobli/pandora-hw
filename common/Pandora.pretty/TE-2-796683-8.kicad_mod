@@ -1,7 +1,7 @@
 (footprint "TE-2-796683-8"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
 		(at 0 -0.5 0)
@@ -20,19 +20,6 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(uuid "04f8041f-472b-4d15-993a-3e528f640b47")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "Footprint" ""
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "8eaf0d38-355c-44d1-9910-966d10b9481e")
 		(effects
 			(font
 				(size 1 1)
@@ -74,7 +61,7 @@
 			(width 0.1)
 			(type default)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.CrtYd")
 		(uuid "0c15f5da-90c5-422f-870d-0e28d4dc4570")
 	)
@@ -85,7 +72,7 @@
 			(width 0.1)
 			(type default)
 		)
-		(fill none)
+		(fill no)
 		(layer "F.Fab")
 		(uuid "c2e0aba7-f27b-4abc-8a67-befdc5d9282d")
 	)
@@ -103,7 +90,7 @@
 	)
 	(pad "1" thru_hole oval
 		(at 0 0)
-		(size 1.524 1.524)
+		(size 3 3)
 		(drill 1.1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -111,7 +98,7 @@
 	)
 	(pad "2" thru_hole oval
 		(at 0 5)
-		(size 1.524 1.524)
+		(size 3 3)
 		(drill 1.1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -119,7 +106,7 @@
 	)
 	(pad "3" thru_hole oval
 		(at 0 10)
-		(size 1.524 1.524)
+		(size 3 3)
 		(drill 1.1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -127,7 +114,7 @@
 	)
 	(pad "4" thru_hole oval
 		(at 0 15)
-		(size 1.524 1.524)
+		(size 3 3)
 		(drill 1.1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -135,7 +122,7 @@
 	)
 	(pad "5" thru_hole oval
 		(at 0 20)
-		(size 1.524 1.524)
+		(size 3 3)
 		(drill 1.1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -143,10 +130,11 @@
 	)
 	(pad "6" thru_hole oval
 		(at 0 25)
-		(size 1.524 1.524)
+		(size 3 3)
 		(drill 1.1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "68904121-8bcc-4c38-bd3e-0e5d39538421")
 	)
+	(embedded_fonts no)
 )
